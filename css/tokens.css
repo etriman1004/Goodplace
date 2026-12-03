@@ -1,0 +1,57 @@
+/* ==========================================================================
+   GoodPlace Editorial Design Tokens
+   Warm Magazine Paper + Terracotta Sunset + Ocean Sage Palette
+   ========================================================================== */
+
+:root {
+  /* Surface & Paper Colors */
+  --bg-page: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-tinted: #f2ede4;
+  --bg-elevated: #fffdf9;
+  --bg-dark: #182128;
+
+  /* Ink / Typography Colors */
+  --ink-primary: #1a2228;
+  --ink-secondary: #4a5560;
+  --ink-muted: #76808a;
+  --ink-inverse: #faf8f4;
+
+  /* Brand Accents */
+  --accent-primary: #d95d39;
+  --accent-primary-hover: #bf4b29;
+  --accent-primary-soft: rgba(217, 93, 57, 0.11);
+  --accent-secondary: #2a6f6d;
+  --accent-secondary-soft: rgba(42, 111, 109, 0.11);
+  --accent-gold: #c48f36;
+
+  /* Borders & Dividers */
+  --border-subtle: #e7e0d6;
+  --border-strong: #d4cabd;
+
+  /* Typography */
+  --font-serif: "Noto Serif KR", "Batang", Georgia, serif;
+  --font-sans: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Elevation / Shadows */
+  --shadow-xs: 0 2px 6px rgba(26, 34, 40, 0.05);
+  --shadow-sm: 0 6px 20px rgba(26, 34, 40, 0.07);
+  --shadow-md: 0 14px 36px rgba(26, 34, 40, 0.10);
+  --shadow-lg: 0 22px 54px rgba(26, 34, 40, 0.16);
+
+  /* Layout Sizes */
+  --container-max: 1120px;
+  --article-max: 840px;
+  --header-height: 70px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 300ms var(--ease-out);
+}
